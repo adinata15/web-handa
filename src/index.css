@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-stone-900 bg-stone-50 antialiased dark:bg-stone-900 dark:text-stone-100;
+  }
+  a {
+    @apply text-blue-800 dark:text-green-400;
+  }
+  a:hover {
+    @apply underline;
+  }
+}
